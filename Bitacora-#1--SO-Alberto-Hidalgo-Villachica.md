@@ -1,5 +1,5 @@
-|   Comandos    |                Función   |  |
-| ------------- |               -------------  | --------------- 
+|   Comandos    |                Función   |  
+| ------------- |               -------------|   
 | sudo apt install |       Buscar nuevos paquetes o instalar algo                      
 | sudo apt upgrade |       Sirve para actualizar                     
 | Clear |                  Sirve para borrar lo que haya puesto en la terminal        
